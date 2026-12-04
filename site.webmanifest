@@ -1,0 +1,1 @@
+{ "name": "SORENCI", "short_name": "SORENCI", "lang": "fr-CI", "start_url": "/sorenci-apercu/", "display": "browser", "background_color": "#ffffff", "theme_color": "#0d3b2e", "icons": [{ "src": "/sorenci-apercu/icon-512.png", "sizes": "512x512", "type": "image/png" }] }
